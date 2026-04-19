@@ -1,0 +1,24 @@
+{
+    "porta_serial": "",
+    "baudrate": 115200,
+    "timeout_teste": 60,
+
+    "flash_commands": [
+        ".\\Gravar\\commander\\commander.exe device masserase --device EFR32BG22CxxxF512",
+        ".\\Gravar\\commander\\commander.exe flash -p 0x0FE00002:0x4B5401000FEFE:8 --device EFR32BG22CxxxF512",
+        ".\\Gravar\\commander\\commander.exe flash .\\Gravar\\fws\\emthw100v2-1000-jigat0.hex --device EFR32BG22CxxxF512",
+        ".\\Gravar\\commander\\commander.exe device reset --timestamp --device EFR32BG22CxxxF512"
+    ],
+
+    "tensao_min": 3.15,
+    "tensao_max": 3.45,
+
+    "corrente_min": 1.0,
+    "corrente_max": 1.5,
+
+    "temperatura_min": 20,
+    "temperatura_max": 30,
+
+    "umidade_min": 45,
+    "umidade_max": 80
+}

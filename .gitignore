@@ -1,0 +1,29 @@
+# Build
+build/
+*.bin
+*.elf
+*.map
+
+# ESP-IDF
+sdkconfig
+sdkconfig.old
+sdkconfig.defaults
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+
+# Logs
+*.log
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# Python (caso use ferramentas)
+__pycache__/
+*.pyc
+
+# Sistema
+.DS_Store
+Thumbs.db
